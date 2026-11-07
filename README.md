@@ -37,7 +37,7 @@ I am a backend engineer working on **FLOW**, a collaboration platform. My intere
 
 ## Open source contributions
 
-**8 merged · 2 awaiting review**
+**8 merged · 2 awaiting review · 1 design proposal**
 
 - **redis/ioredis** · [Merged · PR #2158](https://github.com/redis/ioredis/pull/2158) · [Released in v6.0.0](https://github.com/redis/ioredis/releases/tag/v6.0.0)<br>
   Exported three public API types with compile-time coverage; shipped to npm as `ioredis@6.0.0`.
@@ -57,6 +57,8 @@ I am a backend engineer working on **FLOW**, a collaboration platform. My intere
   Replaced an `any` IPC metrics payload with a type inferred from `prom-client`.
 - **firebase/firebase-admin-node** · [Awaiting review · PR #3229](https://github.com/firebase/firebase-admin-node/pull/3229)<br>
   Surfaces the APNs guidance for `THIRD_PARTY_AUTH_ERROR` instead of a bare error code.
+- **firebase/firebase-admin-node** · [Design proposal · Issue #2488](https://github.com/firebase/firebase-admin-node/issues/2488) · [Benchmark repo](https://github.com/milcho0604/http2-session-reuse-bench)<br>
+  Showed with a reproducible benchmark that `sendEach` opens a new HTTP/2 session per call, and submitted a design proposal for opt-in session reuse; shared with the Firebase team.
 - **microsoft/TypeScript-Website** · [Awaiting review · PR #3615](https://github.com/microsoft/TypeScript-Website/pull/3615)<br>
   Documents implicit export visibility in `.d.ts` declaration files.
 
@@ -70,7 +72,7 @@ A public MCP server for reading, drafting, publishing, backing up, and rendering
 공개 발행은 사용자가 직접 활성화해야 하며, npm 패키지와 Claude Code 플러그인으로 배포합니다.<br>
 Public publishing requires explicit opt-in; distributed through npm and a Claude Code plugin.
 
-`TypeScript` `Node.js 22.18+` `MCP` `GraphQL` · [npm v0.9.5](https://www.npmjs.com/package/@milcho0604/velog-mcp) · **683 tests**
+`TypeScript` `Node.js 22.18+` `MCP` `GraphQL` · [npm v0.9.6](https://www.npmjs.com/package/@milcho0604/velog-mcp) · **684 tests**
 
 ### 🧚 [페어리 (Fairy)](https://github.com/milcho0604/fairy)
 
