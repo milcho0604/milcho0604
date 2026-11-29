@@ -37,8 +37,10 @@ I am a backend engineer working on **FLOW**, a collaboration platform. My intere
 
 ## Open source contributions
 
-**8 merged · 2 awaiting review · 1 design proposal**
+**9 merged · 2 awaiting review · 1 design proposal**
 
+- **stablyai/orca** · [Merged · PR #52282](https://github.com/stablyai/orca/pull/52282) · [Issue #52293](https://github.com/stablyai/orca/issues/52293)<br>
+  Kept app startup alive when antivirus quarantines the SSH PowerShell bootstrap chunk, by moving it off the startup require chain and loading it only when needed.
 - **redis/ioredis** · [Merged · PR #2158](https://github.com/redis/ioredis/pull/2158) · [Released in v6.0.0](https://github.com/redis/ioredis/releases/tag/v6.0.0)<br>
   Exported three public API types with compile-time coverage; shipped to npm as `ioredis@6.0.0`.
 - **prometheus/client_js** · [Merged · PR #798](https://github.com/prometheus/client_js/pull/798)<br>
