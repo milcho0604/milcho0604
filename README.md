@@ -71,8 +71,8 @@ I am a backend engineer working on **FLOW**, a collaboration platform. My intere
 일정·할 일·주간 시간표를 한 앱에서 관리하는 모바일 앱으로, 2026년 12월 Google Play에 출시했고 ChatGPT 앱도 배포했습니다.<br>
 A mobile app for events, to-dos, and weekly timetables in one place, released on Google Play and as a ChatGPT app in December 2026.
 
-AI 비서가 사용자 허락 아래 일정을 읽고 쓰도록 MCP 서버(도구 17개, OAuth 2.1)와 REST API(개인 토큰), llms.txt를 열었고, 권한은 모두 PostgreSQL RLS에 두고 DB 테스트로 검증합니다.<br>
-An MCP server (17 tools, OAuth 2.1), a REST API with personal tokens, and llms.txt let AI assistants such as Claude and ChatGPT read and write the same data with the user's consent; all authorization lives in PostgreSQL RLS, covered by database tests.
+MCP 서버(도구 17개)와 REST API를 만들어 Claude나 ChatGPT에서 대화로 일정을 보고 추가할 수 있습니다. 권한은 모두 PostgreSQL RLS에 두고 DB 테스트로 검증합니다.<br>
+An MCP server (17 tools) and a REST API let you check and add events from Claude or ChatGPT. All authorization lives in PostgreSQL RLS, covered by database tests.
 
 <p align="center">
   <img src="assets/planny-1-home.png" alt="Planny home screen with today's events, anniversaries, and to-dos" width="250">
