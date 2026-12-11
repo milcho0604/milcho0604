@@ -66,6 +66,22 @@ I am a backend engineer working on **FLOW**, a collaboration platform. My intere
 
 ## Selected projects
 
+### 📅 [플래니 (Planny)](https://play.google.com/store/apps/details?id=com.moilga.planny)
+
+일정·할 일·주간 시간표를 한 앱에서 관리하는 모바일 앱으로, 2026년 12월 Google Play에 출시했습니다.<br>
+A mobile app for events, to-dos, and weekly timetables in one place, released on Google Play in December 2026.
+
+MCP 서버(도구 17개, OAuth 2.1)로 Claude에서도 같은 데이터를 읽고 쓰며, 권한은 모두 PostgreSQL RLS에 두고 DB 테스트로 검증합니다.<br>
+An MCP server (17 tools, OAuth 2.1) lets Claude read and write the same data; all authorization lives in PostgreSQL RLS, covered by database tests.
+
+<p align="center">
+  <img src="assets/planny-1-home.png" alt="Planny home screen with today's events, anniversaries, and to-dos" width="250">
+  <img src="assets/planny-2-quickadd.png" alt="Planny one-line quick add parsing date and time from Korean text" width="250">
+  <img src="assets/planny-4-timetable.png" alt="Planny weekly timetable" width="250">
+</p>
+
+`React Native` `Expo` `TypeScript` `Supabase` `PostgreSQL` `MCP` · [Google Play](https://play.google.com/store/apps/details?id=com.moilga.planny) · [홈페이지 / Website](https://planny.moilga.com)
+
 ### 🔌 [velog-mcp](https://github.com/milcho0604/velog-mcp)
 
 Velog의 글 조회·초안·발행·백업·통계와 다이어그램·커버 렌더링을 지원하는 공개 MCP 서버입니다.<br>
