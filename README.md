@@ -68,11 +68,11 @@ I am a backend engineer working on **FLOW**, a collaboration platform. My intere
 
 ### 📅 [플래니 (Planny)](https://play.google.com/store/apps/details?id=com.moilga.planny)
 
-일정·할 일·주간 시간표를 한 앱에서 관리하는 모바일 앱으로, 2026년 12월 Google Play에 출시했습니다.<br>
-A mobile app for events, to-dos, and weekly timetables in one place, released on Google Play in December 2026.
+일정·할 일·주간 시간표를 한 앱에서 관리하는 모바일 앱으로, 2026년 12월 Google Play에 출시했고 ChatGPT 앱 승인도 받았습니다.<br>
+A mobile app for events, to-dos, and weekly timetables in one place, released on Google Play and approved as a ChatGPT app in December 2026.
 
-MCP 서버(도구 17개, OAuth 2.1)로 Claude에서도 같은 데이터를 읽고 쓰며, 권한은 모두 PostgreSQL RLS에 두고 DB 테스트로 검증합니다.<br>
-An MCP server (17 tools, OAuth 2.1) lets Claude read and write the same data; all authorization lives in PostgreSQL RLS, covered by database tests.
+MCP 서버(도구 17개, OAuth 2.1)로 Claude·ChatGPT에서도 같은 데이터를 읽고 쓰며, 권한은 모두 PostgreSQL RLS에 두고 DB 테스트로 검증합니다.<br>
+An MCP server (17 tools, OAuth 2.1) lets Claude and ChatGPT read and write the same data; all authorization lives in PostgreSQL RLS, covered by database tests.
 
 <p align="center">
   <img src="assets/planny-1-home.png" alt="Planny home screen with today's events, anniversaries, and to-dos" width="250">
